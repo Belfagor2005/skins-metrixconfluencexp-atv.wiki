@@ -19,11 +19,10 @@ Now insert your registered key in the dedicated file, and send it to the skin fo
 
 if the files are present, the skin will read your key, so you will not get the "not autorized" message, you will not see any posters or info.
 
-
-![]([url=https://ibb.co/QJLWXMB][img]https://i.ibb.co/YNm5bh9/Immagine.png[/img][/url])
+![](https://i.ibb.co/YNm5bh9/Immagine.png)
 
 And result is.:
-![]([url=https://ibb.co/ngpW5zd][img]https://i.ibb.co/yf23bWv/1-0-19-BBE-3-A2-110-EEEE0000-0-0-0-20220626211331.jpg[/img][/url])
+![](https://i.ibb.co/yf23bWv/1-0-19-BBE-3-A2-110-EEEE0000-0-0-0-20220626211331.jpg)
 
 I can decide what to insert in the infos events, from the renderer file, (I can also differently, but as simple as that)
 
