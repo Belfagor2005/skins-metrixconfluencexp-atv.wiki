@@ -65,3 +65,9 @@ for those who want to try
 - activate the Infobar On Meteo
 
 Update at 26.06.2022 h.22:45
+
+***
+* -- Original author of this skin is iMaxxx
+* -- mod by Adrenalinnrw
+* -- mod by @Dragon@ 
+* -- mod by @Lululla 
