@@ -1,21 +1,23 @@
-Welcome to the skins-metrixconfluencexp-atv wiki!
+## Welcome to the skins-metrixconfluencexp-atv wiki!
 
 In the end I will do another update ..
+So don't rush, many skinners hopefully will use this system and put in the simplest place, I'm not a skinnerman. 
+I play with codes and nothing else
 
 I thought :
-
 -a apikey of tmdb and omdb is already inserted in the renderers, but the limit exceeds the daily one, therefore,
 
 if each of you registers on tmdb or omdb, you can insert in the skin folder through an Ftp software, a file with your own key
 
 Therefore
-
--register on [tmdb](https://www.themoviedb.org/documentation/api) and create an apikey file (without extension)
-
-- register on [omdb](https://www.omdbapi.com/apikey.aspx) and create an omdbkey file (without extension)
-
+* register on [tmdb](https://www.themoviedb.org/documentation/api) and create an apikey file (without extension)
+* register on [omdb](https://www.omdbapi.com/apikey.aspx) and create an omdbkey file (without extension)
 
 Now insert your registered key in the dedicated file, and send it to the skin folder
+
+
+***
+
 
 if the files are present, the skin will read your key, so you will not get the "not autorized" message, you will not see any posters or info.
 
@@ -27,12 +29,13 @@ And result is.:
 ![](https://i.ibb.co/yf23bWv/1-0-19-BBE-3-A2-110-EEEE0000-0-0-0-20220626211331.jpg)
 
 
-I can decide what to insert in the infos events, from the renderer file, (I can also differently, but as simple as that)
+***
 
+I can decide what to insert in the infos events, from the renderer file, (I can also differently, but as simple as that)
+This is the code I use for the output
 `self.text = "Anno: %s\nNazione: %s\nGenere: %s\nRegista: %s\nAttori: %s" % (str(Year),str(Country),str(Genre),str(Director),str(Actors))`
 
-but I can enter a lot of other information
-For eg. Title Movie ->>> CSI : Miami:
+but I can enter a lot of other information for eg. the title Movie ->>> **CSI Miami**:
 
 * "Title": "CSI: Miami",
 * "Year": "2002–2012",
